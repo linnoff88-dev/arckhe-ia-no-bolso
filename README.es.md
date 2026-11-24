@@ -1,6 +1,6 @@
 # IA en el bolsillo
 
-[![IA en el bolsillo](guia/assets/banner-es.jpg)](https://inematds.github.io/ia-no-bolso/guia/es/)
+[![IA en el bolsillo](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,9 +10,9 @@ Cuando usas la IA de una aplicación común, la pregunta sale del celular y lleg
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/ia-no-bolso/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/
 
-📱 **Pruébalo en el celular sin instalar nada:** https://inematds.github.io/ia-no-bolso/celular/?lang=es — abre en el navegador, descarga 1,1 GB una vez y luego funciona en modo avión (probado en Chrome simulando Android y en un celular real el 14/11/2026). Consejo: después de encender, usa "Agregar a la pantalla principal" y queda como app con ícono.
+📱 **Pruébalo en el celular sin instalar nada:** https://linnoff88-dev.github.io/ — abre en el navegador, descarga 1,1 GB una vez y luego funciona en modo avión (probado en Chrome simulando Android y en un celular real el 14/11/2026). Consejo: después de encender, usa "Agregar a la pantalla principal" y queda como app con ícono.
 
 ---
 
@@ -36,7 +36,7 @@ El kit **no** incluye el archivo del modelo: se descarga directamente de Hugging
 ## En 1 minuto
 
 ```bash
-git clone https://github.com/inematds/ia-no-bolso && cd ia-no-bolso
+git clone https://github.com/linnoff88-dev/ia-no-bolso && cd ia-no-bolso
 python3 kit/escolher.py --sistema iphone --ram 8      # ¿mi celular puede con ella? ¿qué archivo?
 bash kit/pc/rodar.sh                                   # en el PC: compila llama.cpp, descarga 1,1 GB, inicia en 127.0.0.1:18431
 python3 kit/medir.py                                   # velocidad + rechazos con 5 preguntas normales
@@ -78,11 +78,11 @@ Sin un celular de prueba, ejecutamos en el PC **solo con el procesador, 4 núcle
 
 ## Kits hermanos
 
-- [ia-privada-3-niveis](https://inematds.github.io/ia-privada-3-niveis/guia/) — IA privada en el computador (normal o sin censura), accesible desde cualquier lugar mediante Tailscale.
-- [ia-sem-censura-defensiva](https://github.com/inematds/ia-sem-censura-defensiva) — usar un modelo sin censura para defenderse, no para atacar.
-- [provedores-semcensura](https://github.com/inematds/provedores-semcensura) — cuando no se puede ejecutar localmente.
+- [ia-privada-3-niveis](https://linnoff88-dev.github.io/ — IA privada en el computador (normal o sin censura), accesible desde cualquier lugar mediante Tailscale.
+- [ia-sem-censura-defensiva](https://github.com/linnoff88-dev/ia-sem-censura-defensiva) — usar un modelo sin censura para defenderse, no para atacar.
+- [provedores-semcensura](https://github.com/linnoff88-dev/provedores-semcensura) — cuando no se puede ejecutar localmente.
 
-Más kits gratis en **[inema.club](https://inema.club)**.
+Más kits gratis en **[ARCKHÉ AI](https://ARCKHÉ AI)**.
 
 ## Licencia
 

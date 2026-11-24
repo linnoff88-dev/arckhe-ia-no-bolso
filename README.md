@@ -1,6 +1,6 @@
-﻿# IA no bolso
+# IA no bolso
 
-[![IA no bolso](guia/assets/banner.jpg)](https://inematds.github.io/ia-no-bolso/guia/)
+[![IA no bolso](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
@@ -10,9 +10,9 @@ Quando vocÃª usa a IA de um aplicativo comum, a pergunta sai do celular e vai 
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/ia-no-bolso/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
-ðŸ“± **Testar no celular sem instalar nada:** https://inematds.github.io/ia-no-bolso/celular/ â€” abre no navegador, baixa 1,1 GB uma vez e depois funciona no modo aviÃ£o (testado no Chrome simulando Android e num celular de verdade em 14/11/2026). Dica: depois de ligar, use "Adicionar Ã  tela inicial" e ela vira app com Ã­cone.
+ðŸ“± **Testar no celular sem instalar nada:** https://linnoff88-dev.github.io/ â€” abre no navegador, baixa 1,1 GB uma vez e depois funciona no modo aviÃ£o (testado no Chrome simulando Android e num celular de verdade em 14/11/2026). Dica: depois de ligar, use "Adicionar Ã  tela inicial" e ela vira app com Ã­cone.
 
 ---
 
@@ -35,7 +35,7 @@ O kit **nÃ£o** traz o arquivo do modelo: ele Ã© baixado direto do Hugging Fa
 ## Em 1 minuto
 
 ```bash
-git clone https://github.com/inematds/ia-no-bolso && cd ia-no-bolso
+git clone https://github.com/linnoff88-dev/ia-no-bolso && cd ia-no-bolso
 python3 kit/escolher.py --sistema iphone --ram 8      # meu celular aguenta? qual arquivo?
 bash kit/pc/rodar.sh                                   # no PC: compila o llama.cpp, baixa 1,1 GB, sobe em 127.0.0.1:18431
 python3 kit/medir.py                                   # velocidade + recusas com 5 perguntas normais
@@ -77,11 +77,11 @@ Sem celular de teste, rodamos no PC **sÃ³ com o processador, 4 nÃºcleos** (o
 
 ## Kits irmÃ£os
 
-- [ia-privada-3-niveis](https://inematds.github.io/ia-privada-3-niveis/guia/) â€” IA privada no computador (normal ou sem censura), acessÃ­vel de qualquer lugar pelo Tailscale.
-- [ia-sem-censura-defensiva](https://github.com/inematds/ia-sem-censura-defensiva) â€” usar modelo sem censura para se defender, nÃ£o para atacar.
-- [provedores-semcensura](https://github.com/inematds/provedores-semcensura) â€” quando nÃ£o dÃ¡ para rodar local.
+- [ia-privada-3-niveis](https://linnoff88-dev.github.io/ â€” IA privada no computador (normal ou sem censura), acessÃ­vel de qualquer lugar pelo Tailscale.
+- [ia-sem-censura-defensiva](https://github.com/linnoff88-dev/ia-sem-censura-defensiva) â€” usar modelo sem censura para se defender, nÃ£o para atacar.
+- [provedores-semcensura](https://github.com/linnoff88-dev/provedores-semcensura) â€” quando nÃ£o dÃ¡ para rodar local.
 
-Mais kits grÃ¡tis em **[inema.club](https://inema.club)**.
+Mais kits grÃ¡tis em **[ARCKHÉ AI](https://ARCKHÉ AI)**.
 
 ## LicenÃ§a
 
@@ -89,4 +89,4 @@ Kit: MIT. Modelo: LFM Open License v1.0 (Liquid AI) â€” nÃ£o incluÃ­do 
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe
