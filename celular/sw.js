@@ -1,7 +1,7 @@
 // IA no bolso — service worker da página "abre e usa".
 // 1) Guarda a página e o motor (wllama) para abrir sem internet (o modelo fica no cache do próprio wllama).
 // 2) Fora do iPhone, liga o isolamento de origem (COOP/COEP credentialless) para o motor usar vários núcleos;
-//    o GitHub Pages não deixa configurar esses cabeçalhos, então o service worker põe na resposta.
+//    o GitHub Pages nêo deixa configurar esses cabeçalhos, entêo o service worker põe na resposta.
 const VERSAO = 'ia-no-bolso-v4';
 const CASCA = ['./', './index.html', './manifest.webmanifest', './icone.svg', './icone-192.png', './icone-512.png', './apple-touch-icon.png', './wllama/index.js', './wllama/wasm/wllama.wasm'];
 const IOS = /iPhone|iPad|iPod/.test(self.navigator.userAgent);
@@ -27,7 +27,7 @@ self.addEventListener('fetch', e => {
   if (url.origin !== location.origin || e.request.method !== 'GET') return;  // modelo e fontes: direto
   e.respondWith((async () => {
     try {
-      const r = await fetch(e.request, { cache: 'no-cache' });  // com internet, sempre a versão mais nova
+      const r = await fetch(e.request, { cache: 'no-cache' });  // com internet, sempre a versêo mais nova
       if (r.ok) { const c = await caches.open(VERSAO); c.put(e.request, r.clone()); }
       return isolar(r);
     } catch (_) {

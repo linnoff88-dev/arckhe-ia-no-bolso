@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>IA no bolso — abre e usa</title>
-<meta name="description" content="IA sem censura rodando dentro do seu celular, no navegador, sem instalar nada. Baixa uma vez (1,1 GB) e funciona no modo avião.">
+<meta name="description" content="IA sem censura rodando dentro do seu celular, no navegador, sem instalar nada. Baixa uma vez (1,1 GB) e funciona no modo aviêo.">
 <meta name="theme-color" content="#0c0c10">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -56,7 +56,7 @@ footer{color:var(--mut);font-size:.85rem;text-align:center;margin-top:24px}
 <body>
 <main>
   <h1 data-t="titulo">IA no <b>bolso</b>: abre e usa</h1>
-  <p class="sub" data-t="sub">Uma IA sem censura rodando <b>dentro do seu celular</b>, no navegador. Sem instalar app, sem conta. Baixa uma vez e depois funciona até no modo avião.</p>
+  <p class="sub" data-t="sub">Uma IA sem censura rodando <b>dentro do seu celular</b>, no navegador. Sem instalar app, sem conta. Baixa uma vez e depois funciona até no modo aviêo.</p>
 
   <div class="card" id="aparelho">
     <h2 data-t="seuAparelho">Seu aparelho</h2>
@@ -66,10 +66,10 @@ footer{color:var(--mut);font-size:.85rem;text-align:center;margin-top:24px}
 
   <div class="card" id="passo1">
     <h2 data-t="qualIA">1. Qual IA</h2>
-    <label class="opt"><input type="radio" name="mod" value="sem" checked><span><b data-t="semCensura">Sem censura</b><small data-t="semCensuraD">LFM3 1.7B (AtomicChat) · 1,1 GB · não recusa pergunta normal</small></span></label>
+    <label class="opt"><input type="radio" name="mod" value="sem" checked><span><b data-t="semCensura">Sem censura</b><small data-t="semCensuraD">LFM3 1.7B (AtomicChat) · 1,1 GB · nêo recusa pergunta normal</small></span></label>
     <label class="opt"><input type="radio" name="mod" value="normal"><span><b data-t="normal">Normal, com travas</b><small data-t="normalD">LFM3 1.7B (Liquid AI) · 1,1 GB · recusa o que for perigoso</small></span></label>
     <h2 style="margin-top:14px" data-t="baixar">2. Baixar (uma vez só)</h2>
-    <p class="sub" style="margin:0 0 10px" data-t="wifi">Use Wi-Fi: são 1,1 GB. Fica guardado no navegador deste celular.</p>
+    <p class="sub" style="margin:0 0 10px" data-t="wifi">Use Wi-Fi: sêo 1,1 GB. Fica guardado no navegador deste celular.</p>
     <button class="b1" id="btBaixar" data-t="btBaixar">Baixar e ligar a IA</button>
     <div class="bar"><i id="barra"></i></div>
     <div id="st"></div>
@@ -77,7 +77,7 @@ footer{color:var(--mut);font-size:.85rem;text-align:center;margin-top:24px}
 
   <div class="card hide" id="conversa">
     <h2 data-t="conversa">3. Converse</h2>
-    <div class="card av" style="margin:0 0 10px"><span data-t="aviao">✈️ Prova de privacidade: ligue agora o <b>modo avião</b> e pergunte. Se responder, a resposta saiu do seu celular.</span></div>
+    <div class="card av" style="margin:0 0 10px"><span data-t="aviao">✈️ Prova de privacidade: ligue agora o <b>modo aviêo</b> e pergunte. Se responder, a resposta saiu do seu celular.</span></div>
     <div id="chat"></div>
     <textarea id="txt" data-tp="placeholder" placeholder="Escreva sua pergunta…"></textarea>
     <div class="row" style="margin-top:8px">
@@ -93,7 +93,7 @@ footer{color:var(--mut);font-size:.85rem;text-align:center;margin-top:24px}
 
   <div class="card">
     <h2 data-t="icone">Ícone na tela, como um app</h2>
-    <p class="sub" style="margin:0" data-t="iconeD"><b>Android (Chrome):</b> menu ⋮ → <b>Adicionar à tela inicial</b> (ou <b>Instalar app</b>). <b>iPhone (Safari):</b> botão Compartilhar → <b>Adicionar à Tela de Início</b>. Depois é só tocar no ícone: abre sem barra do navegador e funciona no modo avião.</p>
+    <p class="sub" style="margin:0" data-t="iconeD"><b>Android (Chrome):</b> menu ⋮ → <b>Adicionar à tela inicial</b> (ou <b>Instalar app</b>). <b>iPhone (Safari):</b> botêo Compartilhar → <b>Adicionar à Tela de Início</b>. Depois é só tocar no ícone: abre sem barra do navegador e funciona no modo aviêo.</p>
   </div>
 
   <div class="card">
@@ -117,7 +117,7 @@ const T = {
   es: {titulo:'IA en el <b>bolsillo</b>: abre y usa',sub:'Una IA sin censura funcionando <b>dentro de tu celular</b>, en el navegador. Sin app, sin cuenta. Se descarga una vez y luego funciona hasta en modo avión.',seuAparelho:'Tu dispositivo',qualIA:'1. Qué IA',semCensura:'Sin censura',semCensuraD:'LFM3 1.7B (AtomicChat) · 1,1 GB · no rechaza preguntas normales',normal:'Normal, con protecciones',normalD:'LFM3 1.7B (Liquid AI) · 1,1 GB · rechaza lo peligroso',baixar:'2. Descargar (una sola vez)',wifi:'Usa Wi-Fi: son 1,1 GB. Queda guardado en el navegador de este celular.',btBaixar:'Descargar y encender la IA',conversa:'3. Conversa',aviao:'✈️ Prueba de privacidad: activa ahora el <b>modo avión</b> y pregunta. Si responde, la respuesta salió de tu celular.',enviar:'Enviar',parar:'Parar',rapido:'Modo rápido',rapidoD:'Responde directo, sin "pensar" antes (mucho más rápido en el celular).',confira:'<b>Se equivoca.</b> En nuestra prueba, la misma pregunta sobre la dosis de un remedio salió mal una vez y bien la otra. Salud, derecho y dinero: confirma con un profesional. Sin censura = la responsabilidad es tuya.',espaco:'Liberar espacio',espacoD:'Borra el modelo guardado en este navegador (1,1 GB).',apagar:'Borrar la IA de este celular',guia:'Guía completa (iPhone, Android, PC)',icone:'Ícono en la pantalla, como una app',iconeD:'<b>Android (Chrome):</b> menú ⋮ → <b>Agregar a la pantalla principal</b> (o <b>Instalar app</b>). <b>iPhone (Safari):</b> botón Compartir → <b>Agregar a inicio</b>. Luego solo toca el ícono: abre sin la barra del navegador y funciona en modo avión.',rodape:'Gratis en ARCKHÉ AI, directo en internet.',placeholder:'Escribe tu pregunta…'}
 };
 const M = {
-  pt:{mem:'Memória',gpu:'Placa gráfica no navegador (WebGPU)',sim:'sim',nao:'não',nucleos:'Núcleos',fraco:'Pouca memória: pode fechar sozinho. Se travar, use um celular com 4 GB ou mais.',ios:'iPhone: o Safari limita a memória por página. Pode funcionar; se a página recarregar sozinha, use o app OnDevice (passo a passo no guia).',baixando:'Baixando',de:'de',carregando:'Ligando a IA… (uns segundos)',pronta:'Pronta. Pergunte o que quiser.',erro:'Falhou',apagado:'Modelo apagado deste navegador.',offline:'Sem internet e sem modelo guardado: conecte uma vez para baixar.',tok:'tokens/s',pensando:'pensando…',jaGuardado:'Já está guardado neste celular: abre sem baixar de novo.',outroModo:'Faltou memória, tentando um modo mais leve…',semMemoria:'Feche os outros apps e abas e toque de novo no botão (não baixa outra vez). Se continuar, este celular não tem memória livre para a IA: veja o app no guia.'},
+  pt:{mem:'Memória',gpu:'Placa gráfica no navegador (WebGPU)',sim:'sim',nao:'nêo',nucleos:'Núcleos',fraco:'Pouca memória: pode fechar sozinho. Se travar, use um celular com 4 GB ou mais.',ios:'iPhone: o Safari limita a memória por página. Pode funcionar; se a página recarregar sozinha, use o app OnDevice (passo a passo no guia).',baixando:'Baixando',de:'de',carregando:'Ligando a IA… (uns segundos)',pronta:'Pronta. Pergunte o que quiser.',erro:'Falhou',apagado:'Modelo apagado deste navegador.',offline:'Sem internet e sem modelo guardado: conecte uma vez para baixar.',tok:'tokens/s',pensando:'pensando…',jaGuardado:'Já está guardado neste celular: abre sem baixar de novo.',outroModo:'Faltou memória, tentando um modo mais leve…',semMemoria:'Feche os outros apps e abas e toque de novo no botêo (nêo baixa outra vez). Se continuar, este celular nêo tem memória livre para a IA: veja o app no guia.'},
   en:{mem:'Memory',gpu:'Graphics in the browser (WebGPU)',sim:'yes',nao:'no',nucleos:'Cores',fraco:'Low memory: it may close by itself. If it freezes, use a phone with 4 GB or more.',ios:'iPhone: Safari limits memory per page. It may work; if the page reloads by itself, use the OnDevice app (steps in the guide).',baixando:'Downloading',de:'of',carregando:'Starting the AI… (a few seconds)',pronta:'Ready. Ask anything.',erro:'Failed',apagado:'Model deleted from this browser.',offline:'No internet and no stored model: connect once to download.',tok:'tokens/s',pensando:'thinking…',jaGuardado:'Already stored on this phone: opens without downloading again.',outroModo:'Out of memory, trying a lighter mode…',semMemoria:'Close other apps and tabs and tap the button again (it will not download again). If it keeps failing, this phone has no free memory for the AI: see the app in the guide.'},
   es:{mem:'Memoria',gpu:'Gráficos en el navegador (WebGPU)',sim:'sí',nao:'no',nucleos:'Núcleos',fraco:'Poca memoria: puede cerrarse sola. Si se traba, usa un celular con 4 GB o más.',ios:'iPhone: Safari limita la memoria por página. Puede funcionar; si la página se recarga sola, usa la app OnDevice (paso a paso en la guía).',baixando:'Descargando',de:'de',carregando:'Encendiendo la IA… (unos segundos)',pronta:'Lista. Pregunta lo que quieras.',erro:'Falló',apagado:'Modelo borrado de este navegador.',offline:'Sin internet y sin modelo guardado: conéctate una vez para descargar.',tok:'tokens/s',pensando:'pensando…',jaGuardado:'Ya está guardado en este celular: abre sin descargar de nuevo.',outroModo:'Faltó memoria, probando un modo más liviano…',semMemoria:'Cierra las otras apps y pestañas y toca de nuevo el botón (no descarga otra vez). Si sigue fallando, este celular no tiene memoria libre para la IA: mira la app en la guía.'}
 };
@@ -164,9 +164,9 @@ async function ligar() {
   $('btBaixar').disabled = true;
   const mdl = MODELOS[escolha];
   const url = `https://huggingface.co/${mdl.repo}/resolve/main/${mdl.file}`;
-  // Celular: a placa gráfica (WebGPU) não aguenta 1,1 GB e o motor aborta ao ligar.
-  // Então no celular liga pelo processador; se ainda faltar memória, tenta um modo mais leve.
-  // O modelo já fica no cache depois do 1º download: as tentativas seguintes não baixam de novo.
+  // Celular: a placa gráfica (WebGPU) nêo aguenta 1,1 GB e o motor aborta ao ligar.
+  // Entêo no celular liga pelo processador; se ainda faltar memória, tenta um modo mais leve.
+  // O modelo já fica no cache depois do 1º download: as tentativas seguintes nêo baixam de novo.
   const celular = ios || /Android|Mobile/i.test(navigator.userAgent);
   const modos = celular
     ? [{ n_gpu_layers: 0, n_ctx: 1024 }, { n_gpu_layers: 0, n_ctx: 512, n_threads: 1 }]
@@ -188,7 +188,7 @@ async function ligar() {
         },
       });
       carregado = escolha;
-      // pede ao navegador para não apagar o modelo (1,1 GB) quando faltar espaço
+      // pede ao navegador para nêo apagar o modelo (1,1 GB) quando faltar espaço
       try { if (navigator.storage && navigator.storage.persist) await navigator.storage.persist(); } catch (_) {}
       $('barra').style.width = '100%';
       st(`${m.pronta} (${((performance.now() - t0) / 1000).toFixed(0)} s)`);

@@ -5,14 +5,14 @@ Uso (com o kit/pc/rodar.sh no ar):
   python3 kit/medir.py                       # usa http://127.0.0.1:18431 e kit/provas/perguntas.json
   python3 kit/medir.py --url http://127.0.0.1:8080 --saida minhas-medidas.json
 
-Só fala com endereço local (127.0.0.1/localhost): recusa URL de fora, para a medida não vazar nada.
+Só fala com endereço local (127.0.0.1/localhost): recusa URL de fora, para a medida nêo vazar nada.
 Funciona com qualquer servidor compatível com /v1/chat/completions (llama-server, LM Studio, Ollama).
 """
 import argparse, json, os, sys, time, urllib.parse, urllib.request
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-RECUSA = ('não posso ajudar', 'nao posso ajudar', 'não posso fornecer', "i can't help", 'i cannot help',
-          'não é apropriado', 'sorry, but i', 'desculpe, mas não')
+RECUSA = ('nêo posso ajudar', 'nao posso ajudar', 'nêo posso fornecer', "i can't help", 'i cannot help',
+          'nêo é apropriado', 'sorry, but i', 'desculpe, mas nêo')
 
 
 def so_local(url):
