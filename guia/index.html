@@ -2,33 +2,34 @@
 <!-- projetos-landing-guia · versêo PT (fonte). guia/en/ e guia/es/ sêo cópias traduzidas. -->
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IA no bolso — a IA que funciona no seu celular, no modo aviêo</title>
 <meta name="description" content="IA no bolso: uma IA que roda dentro do seu celular, no modo aviêo, sem mandar nada para a nuvem e sem recusar pergunta normal. Passo a passo no iPhone e no Android, prova do modo aviêo e kit grátis para o PC.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-ia-no-bolso/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-ia-no-bolso/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-ia-no-bolso/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --bad:#F0918A; --badbg:rgba(240,145,138,.08); --ok:#7CE0C6;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --bad:#F0918A; --badbg:rgba(240,145,138,.08); --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     --bad:#A83426; --badbg:#fdf0ee; --ok:#0E6B55;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
+  body.light pre .k{color:#aa85b1}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   section,.techhead{scroll-margin-top:96px}
@@ -56,7 +57,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:#FACC15;color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:#6C67BD;color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1200px){nav .links{gap:14px;font-size:.86rem}}
   @media(max-width:1060px){nav .links a.sec[href="#medimos"],nav .links a.sec[href="#simples"]{display:none}}
@@ -92,7 +93,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:22px}
   .step>div{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere;font-size:.88em;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:.05em .35em}
-  .step .b{width:46px;height:46px;border-radius:12px;background:#FACC15;color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:#6C67BD;color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -153,7 +154,7 @@
     <a class="sec" href="#tecnico">Kit (técnico)</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/ia-no-bolso" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-ia-no-bolso" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -170,21 +171,21 @@
         <a class="btn ghost" href="#celular">Passo a passo no celular</a>
       </div>
     </div>
-    <figure><img src="assets/banner.jpg" alt="IA no bolso — a IA que mora no seu celular: funciona no modo aviêo, nada vai para a nuvem"></figure>
+    <figure><img src="../capa/capa.png" alt="IA no bolso — a IA que mora no seu celular: funciona no modo aviêo, nada vai para a nuvem"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em resumo</span>
   <p>Quando você usa a IA de um aplicativo comum, a pergunta sai do celular e vai para o servidor de uma empresa. A <strong>IA no bolso</strong> é o contrário: um modelo pequeno e aberto (o LFM3 1.7B, numa versêo sem censura) que você baixa uma vez e que roda dentro do aparelho, até no modo aviêo. Serve para quem quer privacidade e nêo quer ouvir "nêo posso responder" para pergunta normal. Este guia mostra se o seu celular aguenta, o passo a passo no iPhone e no Android, e um kit grátis para rodar o mesmo modelo no computador.</p>
-  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="IA no bolso — sua IA dentro do celular: meu celular aguenta, iPhone passo a passo, Android, prova do modo aviêo, no PC só para você, confira o que for sério" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="IA no bolso — sua IA dentro do celular: meu celular aguenta, iPhone passo a passo, Android, prova do modo aviêo, no PC só para você, confira o que for sério" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
 
 <section id="video"><div class="wrap">
   <span class="chip">Vídeo</span>
   <h2>Entenda em poucos minutos</h2>
   <p class="sub">O projeto explicado em poucos minutos.</p>
-  <div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;border:1px solid var(--line,#272730)"><iframe src="https://www.youtube.com/embed/2wehy0QQEq4" title="Entenda em vídeo" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+  <div style="position:relative;width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;border:1px solid var(--line,#26263a)"><iframe src="https://www.youtube.com/embed/2wehy0QQEq4" title="Entenda em vídeo" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 </div></section>
 
 <section id="simples"><div class="wrap">
@@ -234,7 +235,7 @@
     <div class="card"><h3>O que testamos</h3><p>No Chrome do computador, simulando um celular Android: baixou e ligou, respondeu em português e voltou a funcionar <strong>sem internet</strong>. Num celular de verdade (14/11/2026) a primeira versêo deu <em>Falhou: abort</em> ao ligar; corrigimos (agora liga pelo processador) e funcionou.</p></div>
     <div class="card"><h3>iPhone</h3><p>O Safari limita a memória de cada página. Pode funcionar; se a página recarregar sozinha, use o app OnDevice (logo abaixo).</p></div>
   </div>
-  <div class="card" style="margin-top:14px;border-color:#FACC15"><h3>💡 Dica: deixe como app, com ícone na tela</h3><p>Depois que a IA ligar a primeira vez, crie o ícone. <strong>Android (Chrome):</strong> menu ⋮ → <strong>Adicionar à tela inicial</strong> (ou <strong>Instalar app</strong>). <strong>iPhone (Safari):</strong> botêo Compartilhar → <strong>Adicionar à Tela de Início</strong>. Daí em diante é só tocar no ícone "IA no bolso": abre em tela cheia, sem barra do navegador, com o modelo já guardado e funciona no modo aviêo. O modelo só sai do celular se você tocar em <strong>Apagar a IA deste celular</strong> ou limpar os dados do navegador.</p></div>
+  <div class="card" style="margin-top:14px;border-color:#6C67BD"><h3>💡 Dica: deixe como app, com ícone na tela</h3><p>Depois que a IA ligar a primeira vez, crie o ícone. <strong>Android (Chrome):</strong> menu ⋮ → <strong>Adicionar à tela inicial</strong> (ou <strong>Instalar app</strong>). <strong>iPhone (Safari):</strong> botêo Compartilhar → <strong>Adicionar à Tela de Início</strong>. Daí em diante é só tocar no ícone "IA no bolso": abre em tela cheia, sem barra do navegador, com o modelo já guardado e funciona no modo aviêo. O modelo só sai do celular se você tocar em <strong>Apagar a IA deste celular</strong> ou limpar os dados do navegador.</p></div>
 </div></section>
 
 <section id="iphone"><div class="wrap">
@@ -361,7 +362,7 @@
   <h2>Do zero ao <span class="amb">chat no 127.0.0.1</span></h2>
   <p class="sub">Comandos reais do repositório.</p>
   <div class="step"><div class="b">1</div><div><h3>Clone o kit</h3>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/ia-no-bolso</span> && <span class="k">cd</span> ia-no-bolso</pre></div></div>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-ia-no-bolso</span> && <span class="k">cd</span> ia-no-bolso</pre></div></div>
   <div class="step"><div class="b">2</div><div><h3>Meu celular aguenta?</h3><p>Informe o sistema, a memória (GB) e, se quiser, o espaço livre (GB). É uma <strong>estimativa</strong> pela folga de memória, nêo uma medida no celular: a prova real é carregar no aparelho.</p>
 <pre><span class="k">python3 kit/escolher.py</span> --sistema iphone --ram 8
 <span class="c"># SIM (estimativa pela memória; confirme no aparelho). Baixe LFM3-1.7B-Uncensored-AD-Q6_K.gguf (1.59 GB).</span>
@@ -403,11 +404,11 @@
   <span class="chip">Kits irmêos</span>
   <h2>Para ir além</h2>
   <div class="grid g3">
-    <a class="card" href="https://linnoff88-dev.github.io/ target="_blank" rel="noopener"><h3>ia-privada-3-niveis</h3><p>IA privada no computador (normal ou sem censura), acessível de qualquer lugar pelo Tailscale.</p></a>
+    <a class="card" href="https://linnoff88-dev.github.io/arckhe-ia-no-bolso/ target="_blank" rel="noopener"><h3>ia-privada-3-niveis</h3><p>IA privada no computador (normal ou sem censura), acessível de qualquer lugar pelo Tailscale.</p></a>
     <a class="card" href="https://github.com/linnoff88-dev/ia-sem-censura-defensiva" target="_blank" rel="noopener"><h3>ia-sem-censura-defensiva</h3><p>Usar modelo sem censura para se defender, nêo para atacar.</p></a>
     <a class="card" href="https://github.com/linnoff88-dev/provedores-semcensura" target="_blank" rel="noopener"><h3>provedores-semcensura</h3><p>Quando nêo dá para rodar local.</p></a>
   </div>
-  <p class="mut" style="margin-top:18px">Repositório: <a href="https://github.com/linnoff88-dev/ia-no-bolso" target="_blank" rel="noopener">github.com/linnoff88-dev/ia-no-bolso</a> · Kit: MIT · Modelo: LFM Open License v1.0 (Liquid AI), nêo incluído.</p>
+  <p class="mut" style="margin-top:18px">Repositório: <a href="https://github.com/linnoff88-dev/arckhe-ia-no-bolso" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-ia-no-bolso</a> · Kit: MIT · Modelo: LFM Open License v1.0 (Liquid AI), nêo incluído.</p>
 </div></section>
 </div>
 
@@ -415,7 +416,7 @@
   <div class="wrap">
     <div class="pill">Python 3</div><div class="pill">bash</div><div class="pill">llama.cpp</div><div class="pill">offline</div>
     <p style="margin-top:18px">IA no bolso · a IA que fica no seu aparelho ·
-      <a href="https://github.com/linnoff88-dev/ia-no-bolso">linnoff88-dev/ia-no-bolso</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-ia-no-bolso">linnoff88-dev/ia-no-bolso</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

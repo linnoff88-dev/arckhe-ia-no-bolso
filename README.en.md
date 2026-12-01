@@ -1,6 +1,6 @@
 # AI in Your Pocket
 
-[![AI in Your Pocket](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![AI in Your Pocket](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-no-bolso/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,9 +10,9 @@ When you use AI in a regular app, your question leaves your phone and goes to a 
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-ia-no-bolso/
 
-📱 **Try it on your phone, nothing to install:** https://linnoff88-dev.github.io/ — opens in the browser, downloads 1.1 GB once and then works in airplane mode (tested in Chrome emulating Android and on a real phone on Nov 14, 2026). Tip: after it starts, use "Add to Home screen" and it becomes an app with an icon.
+📱 **Try it on your phone, nothing to install:** https://linnoff88-dev.github.io/arckhe-ia-no-bolso/ — opens in the browser, downloads 1.1 GB once and then works in airplane mode (tested in Chrome emulating Android and on a real phone on Nov 14, 2026). Tip: after it starts, use "Add to Home screen" and it becomes an app with an icon.
 
 ---
 
@@ -36,7 +36,7 @@ The kit does **not** include the model file: it is downloaded directly from Hugg
 ## In 1 minute
 
 ```bash
-git clone https://github.com/linnoff88-dev/ia-no-bolso && cd ia-no-bolso
+git clone https://github.com/linnoff88-dev/arckhe-ia-no-bolso && cd ia-no-bolso
 python3 kit/escolher.py --sistema iphone --ram 8      # can my phone handle it? which file?
 bash kit/pc/rodar.sh                                   # on PC: compiles llama.cpp, downloads 1.1 GB, starts at 127.0.0.1:18431
 python3 kit/medir.py                                   # speed + refusals with 5 normal questions
@@ -78,7 +78,7 @@ Without a test phone, we ran it on a PC **using only the processor, 4 cores** (t
 
 ## Related kits
 
-- [ia-privada-3-niveis](https://linnoff88-dev.github.io/ — private AI on your computer (regular or uncensored), accessible from anywhere through Tailscale.
+- [ia-privada-3-niveis](https://linnoff88-dev.github.io/arckhe-ia-no-bolso/ — private AI on your computer (regular or uncensored), accessible from anywhere through Tailscale.
 - [ia-sem-censura-defensiva](https://github.com/linnoff88-dev/ia-sem-censura-defensiva) — use an uncensored model to defend yourself, not to attack.
 - [provedores-semcensura](https://github.com/linnoff88-dev/provedores-semcensura) — when you can’t run it locally.
 
