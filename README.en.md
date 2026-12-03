@@ -82,7 +82,7 @@ Without a test phone, we ran it on a PC **using only the processor, 4 cores** (t
 - [ia-sem-censura-defensiva](https://github.com/linnoff88-dev/ia-sem-censura-defensiva) — use an uncensored model to defend yourself, not to attack.
 - [provedores-semcensura](https://github.com/linnoff88-dev/provedores-semcensura) — when you can’t run it locally.
 
-More free kits at **[ARCKHÉ AI](https://ARCKHÉ AI)**.
+More free kits at **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)**.
 
 ## License
 

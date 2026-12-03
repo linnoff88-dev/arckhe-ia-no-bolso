@@ -82,7 +82,7 @@ Sin un celular de prueba, ejecutamos en el PC **solo con el procesador, 4 núcle
 - [ia-sem-censura-defensiva](https://github.com/linnoff88-dev/ia-sem-censura-defensiva) — usar un modelo sin censura para defenderse, no para atacar.
 - [provedores-semcensura](https://github.com/linnoff88-dev/provedores-semcensura) — cuando no se puede ejecutar localmente.
 
-Más kits gratis en **[ARCKHÉ AI](https://ARCKHÉ AI)**.
+Más kits gratis en **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)**.
 
 ## Licencia
 
