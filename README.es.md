@@ -1,6 +1,6 @@
 # IA en el bolsillo
 
-[![IA en el bolsillo](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ia-no-bolso/
+[![IA en el bolsillo](https://linnoff88-dev.github.io/arckhe-ia-no-bolso/guia/)](https://linnoff88-dev.github.io/arckhe-ia-no-bolso/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -79,8 +79,8 @@ Sin un celular de prueba, ejecutamos en el PC **solo con el procesador, 4 núcle
 ## Kits hermanos
 
 - [ia-privada-3-niveis](https://linnoff88-dev.github.io/arckhe-ia-no-bolso/ — IA privada en el computador (normal o sin censura), accesible desde cualquier lugar mediante Tailscale.
-- [ia-sem-censura-defensiva](https://github.com/linnoff88-dev/ia-sem-censura-defensiva) — usar un modelo sin censura para defenderse, no para atacar.
-- [provedores-semcensura](https://github.com/linnoff88-dev/provedores-semcensura) — cuando no se puede ejecutar localmente.
+- [ia-sem-censura-defensiva](https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva) — usar un modelo sin censura para defenderse, no para atacar.
+- [provedores-semcensura](https://github.com/linnoff88-dev/arckhe-provedores-semcensura) — cuando no se puede ejecutar localmente.
 
 Más kits gratis en **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)**.
 
