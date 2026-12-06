@@ -81,7 +81,7 @@ Sem celular de teste, rodamos no PC **só com o processador, 4 núcleos** (o mai
 - [ia-sem-censura-defensiva](https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva) — usar modelo sem censura para se defender, não para atacar.
 - [provedores-semcensura](https://github.com/linnoff88-dev/arckhe-provedores-semcensura) — quando não dá para rodar local.
 
-Mais kits grátis em **[https://linnoff88-dev.github.io/arckhe-ia-no-bolso](https://linnoff88-dev.github.io/arckhe-ia-no-bolso/guia/index.html)**.
+Mais kits grátis em **[https://linnoff88-dev.github.io/arckhe-ia-no-bolso/](https://linnoff88-dev.github.io/arckhe-ia-no-bolso/guia/index.html)**.
 
 ## Licença
 
